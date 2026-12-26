@@ -1,0 +1,17 @@
+{
+  "name": "bookkeep",
+  "version": "1.0.0",
+  "private": true,
+  "description": "本地个人账本：银行卡、信用卡、证券、理财与日常记账",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

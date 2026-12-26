@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>私账 · 本地账本</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Outfit:wght@380;500;650&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <aside class="rail">
+      <div class="brand">
+        <span class="seal">账</span>
+        <div>
+          <strong>私账</strong>
+          <small>只存在这台电脑</small>
+        </div>
+      </div>
+      <nav id="nav">
+        <button data-view="overview" class="active">总览</button>
+        <button data-view="banks">银行卡</button>
+        <button data-view="credits">信用卡</button>
+        <button data-view="securities">证券</button>
+        <button data-view="wealth">理财</button>
+        <button data-view="idle">闲置</button>
+        <button data-view="swipe">刷单</button>
+        <button data-view="expenses">记账</button>
+        <button data-view="bills">账单</button>
+        <button data-view="clawbot">微信入账</button>
+        <button data-view="data">迁移</button>
+      </nav>
+      <p class="rail-foot">数据目录<br /><code>data/bookkeep.db</code></p>
+    </aside>
+
+    <main>
+      <header class="top">
+        <div>
+          <p class="eyebrow" id="eyebrow">本月账房</p>
+          <h1 id="page-title">总览</h1>
+        </div>
+        <form id="quick-ingest" class="quick">
+          <input id="quick-text" placeholder="像对微信说话一样：记账 生活 35 午饭" />
+          <button type="submit">入账</button>
+        </form>
+      </header>
+      <p id="toast" class="toast" hidden></p>
+      <section id="view"></section>
+    </main>
+
+    <dialog id="editor">
+      <form method="dialog" id="editor-form">
+        <h2 id="editor-title">编辑</h2>
+        <div id="editor-fields" class="fields"></div>
+        <div class="dialog-actions">
+          <button type="button" id="editor-cancel" class="ghost">取消</button>
+          <button type="button" class="solid" id="editor-save">保存</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
