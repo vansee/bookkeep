@@ -386,6 +386,8 @@ function renderClawbot(d) {
           ${c.bound ? `<button class="ghost" id="claw-logout">解除绑定</button>` : ""}
         </div>
         <p class="muted">状态：${c.bound ? "已绑定" : "未绑定"} ${c.polling ? "· 正在收消息" : ""}</p>
+        <p class="muted">指令执行后，成功或失败结果会回复到微信 ClawBot 对话。</p>
+        ${c.lastReplyAt ? `<p class="muted">最近回复：${esc(c.lastReplyAt)}</p>` : ""}
         ${c.lastError ? `<p class="up">${esc(c.lastError)}</p>` : ""}
         <pre class="help">记账 生活 35 午饭 尾号1234
 添加银行卡 招商银行 622588881234 2028-12 余额 15000
